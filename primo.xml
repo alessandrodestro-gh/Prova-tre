@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE Ricettario SYSTEM dtdPrimo.dtd>
+<Ricettario>
+  <Ricetta>
+      <Nome>
+        Carbonara
+      </Nome>
+      <Ingredienti>
+        Uova, Pasta
+      </Ingredienti>
+      <Cottura>
+      Sufficente
+      </Cottura>
+  </Ricetta>
+  <Ricetta>
+      <Nome>
+        Matriciana
+      </Nome>
+      <Ingredienti>
+        Ingredienti_matriciana
+      </Ingredienti>
+      <Cottura>
+      Abbastanza
+      </Cottura>
+  </Ricetta>
+  <Ricetta>
+      <Nome>
+        Carne al carbone
+      </Nome>
+      <Ingredienti>
+        Carne
+      </Ingredienti>
+      <Cottura>
+      Troppa
+      </Cottura>
+  </Ricetta>
+</Ricettario>

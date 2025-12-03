@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+    <cliente>
+        <nome>Mario</nome>
+        <cognome>Rossi</cognome>
+        <indirizzo>Via CasaTua 1 - 33333</indirizzo>
+        <telefono>1234567890</telefono>
+            <articoli>
+                <articolo>
+                    <descrizione>Plumbus</descrizione>
+                    <quantità>1</quantità>
+                    <prezzo>1</prezzo>
+                </articolo>
+                <articolo>
+                    <descrizione>Plumbus</descrizione>
+                    <quantità>1</quantità>
+                    <prezzo>1</prezzo>
+                </articolo>
+            </articoli>
+    </cliente>
